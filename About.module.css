@@ -1,0 +1,164 @@
+.about {
+  padding: 6rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Left: avatar panels */
+.panelStack {
+  border: 4px solid #000;
+  box-shadow: 7px 7px 0 #000;
+  overflow: hidden;
+}
+
+.panelTop {
+  background: #e8001c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 4px solid #000;
+  position: relative;
+}
+
+.panelTop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #ffe600;
+  border: 4px solid #000;
+  box-shadow: 4px 4px 0 #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bangers', cursive;
+  font-size: 2.8rem;
+  letter-spacing: 0.05em;
+  color: #000;
+  position: relative;
+  z-index: 3;
+   overflow: hidden; 
+}
+
+.avatarPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.panelCaption {
+  background: #fffde7;
+  padding: 0.6rem 1rem;
+  font-family: 'Bangers', cursive;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: #000;
+}
+
+.sfx {
+  font-family: 'Bangers', cursive;
+  font-size: 3rem;
+  color: #ffe600;
+  -webkit-text-stroke: 3px #000;
+  text-shadow: 4px 4px 0 #0033cc;
+  letter-spacing: 0.1em;
+  margin-top: 1rem;
+  transform: rotate(-4deg);
+  display: inline-block;
+}
+
+/* Right */
+.bioPanel {
+  background: #fff;
+  border: 3.5px solid #000;
+  box-shadow: 5px 5px 0 #000;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.bioPanel::before {
+  content: 'Эпизод 1';
+  position: absolute;
+  top: -14px; left: 16px;
+  background: #0033cc;
+  color: #fff;
+  font-family: 'Bangers', cursive;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  padding: 0 8px;
+  border: 2px solid #000;
+}
+
+.bio {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: #111;
+}
+
+.bio strong {
+  color: #e8001c;
+  font-weight: 900;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  background: #fffde7;
+  border: 3px solid #000;
+  box-shadow: 3px 3px 0 #000;
+  padding: 0.8rem 1rem;
+  transition: transform 0.15s;
+}
+
+.fact:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 #000;
+}
+
+.factIcon { font-size: 1.4rem; }
+
+.factLabel {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.factValue {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #000;
+}
+
+@media (max-width: 800px) {
+  .inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 500px) {
+  .facts { grid-template-columns: 1fr; }
+}
